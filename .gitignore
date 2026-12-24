@@ -1,0 +1,22 @@
+# MATLAB temporary and backup files
+*.asv
+*.m~
+*.autosave
+*.slxc
+
+# MATLAB generated folders
+slprj/
+codegen/
+
+# MATLAB crash and workspace files
+matlab_crash_dump.*
+octave-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
